@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浏览器检测</title></head>
+<body>
+<p>正在检测浏览器…</p>
+<script>
+// 独立检测入口：放在 site 同级目录。
+// 浏览器达标 -> 进 index.html；不达标 -> 跳 upgrade.html（显示“浏览器版本过低”）
+location.replace('site/upgrade.html?b=' + encodeURIComponent(navigator.userAgent) + '&force=1');
+</script></body></html>

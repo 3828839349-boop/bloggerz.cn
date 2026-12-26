@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浏览器版本过低 | BLOGGERZ</title>
+<style>
+  html,body{margin:0;padding:0;background:#fff}
+  body{padding:40px 16px;color:#111;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;text-align:center}
+  .w{max-width:880px;margin:0 auto}
+  h1{font-size:30px;margin:0 0 26px;font-weight:700}
+  p{font-size:17px;line-height:1.9;margin:6px 0;color:#333}
+  .cur{color:#9aa0a6;font-size:14px;margin:22px 0 30px;word-break:break-all}
+  .hr{height:1px;background:#e6e6e6;margin:26px 0 30px}
+  .tip{font-size:15px;color:#555;margin-bottom:22px}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  a.c{display:block;padding:18px 8px;background:#f6f6f6;border-radius:6px;text-decoration:none;color:#111}
+  a.c img{width:46px;height:46px;display:block;margin:0 auto 14px}
+  a.c b{display:block;font-size:17px;margin-bottom:6px}
+  a.c span{font-size:12px;color:#888;line-height:1.5}
+  
+  .back a{color:#333;text-decoration:none;border-bottom:1px solid #ccc}
+  .ft{margin-top:46px;font-size:13px;color:#999;letter-spacing:2px}
+  @media(max-width:700px){.cards{grid-template-columns:repeat(2,1fr)}h1{font-size:23px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>浏览器版本过低</h1>
+  <p>您当前使用的浏览器已无法正常访问本站，请升级您的浏览器。</p>
+  <p>浏览器最低内核版本要求： Chromium 85、FireFox 65 或 Safari 14.1</p>
+  <p>不支持 IE 和旧版 Edge 浏览器（EdgeHTML）</p>
+  <p class="cur" id="cur">当前浏览器：检测中…</p>
+  <div class="hr"></div>
+  <p class="tip">下载推荐的浏览器（点击图标即可跳转官网）</p>
+  <div class="cards">
+    <a class="c" href="https://www.google.cn/chrome/" target="_blank" rel="noopener"><img alt="Chrome" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDggNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjAiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjQgNEMxMy45IDQgNiAxMy45IDYgMjRjMCA0LjYgMS40IDguOCAzLjggMTIuM0wxNS4zIDI0SDI0VjR6IiBmaWxsPSIjZTkzNDI2Ii8+PHBhdGggZD0iTTQyIDI0YzAtNi4yLTMuNS0xMS42LTguNy0xNC4zTDI0IDI0aDE4eiIgZmlsbD0iI2YzYmM0MCIvPjxwYXRoIGQ9Ik0yNyAzM0wxOC40IDE3LjdBNTguMTUgMTguMCAwIDAwNiAyNGMwIDkuOSA4LjEgMTggMTggMTggNC42IDAgOC44LTEuNyAxMi4tNC41TDQyIDI0SDI3eiIgZmlsbD0iIzBhOWQ1OCIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjciIGZpbGw9IiMzNGE4ZTMiLz48L3N2Zz4="><b>Chrome</b><span>谷歌浏览器</span></a>
+    <a class="c" href="https://www.firefox.com.cn/" target="_blank" rel="noopener"><img alt="Firefox" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDggNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjAiIGZpbGw9IiNmZjZlMjIiLz48cGF0aCBkPSJNMjYgOGMtNyAwLTEyIDUtMTIgMTIgMCA0IDIgNyA1IDktMi00IDAtOCAzLTEwIDItMyA2LTYgMTEtNiA2IDAgMTAgNCAxMSA5IDMtMiA1LTYgNS0xMCAwLTctNS0xNC0xMy0xNHoiIGZpbGw9IiNmZjMzMmUiLz48cGF0aCBkPSJNMjUgMTVjLTQgMi02IDYtNSAxMCAxLTMgMy01IDYtNnMtNS0xLTItNGMwIDAgMSAwIDEgMHoiIGZpbGw9IiNmZmYiLz48L3N2Zz4="><b>Firefox</b><span>火狐浏览器</span></a>
+    <a class="c" href="https://www.microsoft.com/edge/download" target="_blank" rel="noopener"><img alt="Edge" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDggNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGVmOGZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDI3YWM0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjAiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMzYgMjBjLTItNy05LTktMTUtNy01IDItNyA4LTUgMTMgMyA2IDkgNyAxNCA1IDItMSA0LTMgNS01LTYgMi0xMS0xLTEzLTZzMS0xMCA2LTExYzYtMSAxMSAzIDEyIDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+"><b>Edge</b><span>微软浏览器</span></a>
+    <a class="c" href="https://www.supermium.net/" target="_blank" rel="noopener"><img alt="Supermium" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDggNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjAiIGZpbGw9IiMxZjc5MzMiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIxNCIgZmlsbD0iIiNmZmYiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSI4IiBmaWxsPSIjMWE3M2UzIi8+PC9zdmc+"><b>Supermium</b><span>支持 Win7、XP 的新版 Chromium 浏览器</span></a>
+  </div>
+  <div class="ft">© BLOGGERZ</div>
+</div>
+<script>
+/* 独立升级页：显示当前浏览器名（由 script.js 跳转时带 ?b= 参数） */
+(function(){
+  var n='';
+  try{
+    var q=new URL(location.href).searchParams.get('b');
+    if(q) n=decodeURIComponent(q);
+  }catch(e){}
+  if(!n){
+    var UA=navigator.userAgent||'',m;
+    if(/MSIE\s|Trident\//.test(UA)) n='IE';
+    else if(m=UA.match(/Edge\/(\d+(?:\.\d+)?)/)) n='旧版 Edge '+m[1]+'（EdgeHTML）';
+    else if(m=UA.match(/Firefox\/(\d+(?:\.\d+)?)/)) n='Firefox '+m[1];
+    else if(m=UA.match(/Version\/(\d+(?:\.\d+)?)/)) n='Safari '+m[1];
+    else if(m=UA.match(/Chrom(?:e|ium)\/(\d+(?:\.\d+)?)/)) n='Chromium 内核 '+m[1];
+    else n='未知浏览器';
+  }
+  var el=document.getElementById('cur');
+  if(el) el.textContent='当前浏览器：'+n;
+})();
+</script>
+</body>
+</html>

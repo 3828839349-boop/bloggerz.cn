@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLOGGER Z | 数码内容 · 资源工具 | BloggerZ.cn</title>
+<meta name="description" content="业余数码爱好者，非专业人士。分享 Windows、系统体验与数码内容。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23111'/><text x='50' y='68' font-size='60' font-family='Arial' font-weight='900' fill='%23fff' text-anchor='middle'>Z</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('no-js')</script>
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html">BLOGGER<span>Z</span></a>
+    <nav class="links" id="links">
+      <a href="index.html" data-page="home" class="on">主页</a>
+      <a href="content.html" data-page="content">内容</a>
+      <a href="downloads.html" data-page="downloads">资源</a>
+      <a href="about.html" data-page="about">关于我们</a>
+    </nav>
+    <div class="theme-seg" id="themeSeg" role="group" aria-label="明暗模式">
+      <button class="tseg" data-mode="auto" title="跟随系统" aria-label="跟随系统">
+        <svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="1.6"/><path d="M8 20h8M12 16.5V20"/></svg>
+      </button>
+      <button class="tseg" data-mode="light" title="亮色模式" aria-label="亮色模式">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+      </button>
+      <button class="tseg" data-mode="dark" title="暗色模式" aria-label="暗色模式">
+        <svg viewBox="0 0 24 24"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.8 8.8 0 1 0 10.8 10.8z"/></svg>
+      </button>
+      <span class="tseg-thumb" id="tsegThumb"></span>
+    </div>
+    <button class="burger" id="burger" aria-label="菜单"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- 主页 -->
+<section id="home" class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt reveal">
+      <p class="kicker">BLOGGERZ.CN PRESENTS</p>
+      <h1>业余数码爱好者<br><em>非专业人士</em></h1>
+      <p class="lead">记录 Windows 折腾、系统体验与数码日常。内容仅供参考，欢迎交流。</p>
+      <div class="hero-btns">
+        <a class="btn solid" href="#content">观看视频 ▸</a>
+        <a class="btn" href="#downloads">下载与工具</a>
+      </div>
+      <div class="stats">
+        <div><b data-n="5">0</b><span>视频</span></div>
+        <div><b data-n="8">0</b><span>图文</span></div>
+        <div><b data-n="5">0</b><span>下载</span></div>
+        <div><b data-n="75">0</b><span>工具</span></div>
+      </div>
+    </div>
+    <div class="hero-side reveal">
+      <div class="avatar-box">
+        <img src="avatar.png" alt="BLOGGER Z" width="320" height="320">
+        <span class="rec">● 2人正在直播</span>
+      </div>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>bash — bloggerz</span></div>
+        <pre id="term"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="f-logo">BLOGGER<span>Z</span></p>
+      <p class="f-copy">© 2026 BloggerZ.cn. All rights reserved.</p>
+    </div>
+    <div class="follow">
+      <p>FOLLOW US</p>
+      <div class="f-icos"><a href="https://space.bilibili.com/3546801776888637" target="_blank" rel="noopener" title="哔哩哔哩"><svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5.5" width="19" height="14" rx="4" stroke="currentColor" stroke-width="1.6"/><path d="M7 2.8 10 6M17 2.8 14 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="12" r="1.1" fill="currentColor"/><circle cx="15" cy="12" r="1.1" fill="currentColor"/></svg></a><a href="https://www.youtube.com/" target="_blank" rel="noopener" title="YouTube"><svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="6" width="19" height="12" rx="3.5" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a><a href="https://weibo.com/" target="_blank" rel="noopener" title="微博"><svg viewBox="0 0 24 24" fill="none"><ellipse cx="10" cy="14.5" rx="6.5" ry="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="14.8" r="1.4" fill="currentColor"/><path d="M14.5 3.5c3 0 5.5 2.2 5.5 5M14.5 6.8c1.4 0 2.6 1 2.6 2.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a><a href="https://www.douyin.com/" target="_blank" rel="noopener" title="抖音"><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2v9.2a3.3 3.3 0 1 1-2.4-3.2V5.4a6 6 0 1 0 4.1 5.7V8.2a4 4 0 0 0 3.3 1.6V6.8A4 4 0 0 1 13.5 2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a><a href="https://wx.qq.com/" target="_blank" rel="noopener" title="微信"><svg viewBox="0 0 24 24" fill="none"><path d="M9.2 3.5C5.5 3.5 2.5 6 2.5 9.1c0 1.8 1 3.4 2.6 4.4L4.4 15.6l2.2-1.1c.8.2 1.6.3 2.4.3h.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.8" cy="8.6" r="1" fill="currentColor"/><circle cx="11" cy="8.6" r="1" fill="currentColor"/><path d="M14.5 11.5c-2.8 0-5 2-5 4.3 0 2.4 2.2 4.3 5 4.3.7 0 1.3-.1 1.9-.3l1.9 1-.5-1.6c1.5-.9 2.5-2.3 2.5-3.9 0-2.3-2.2-3.8-4.8-3.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="13.2" cy="15.5" r=".9" fill="currentColor"/><circle cx="16.4" cy="15.5" r=".9" fill="currentColor"/></svg></a></div>
+    </div>
+    <div class="f-note">
+      <p>本网站借助 AI 编写。</p>
+      <p>版权所有 © 转载请注明出处，未经许可禁止搬运</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="to-top" id="toTop" aria-label="回到顶部">↑</a>
+<div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script src="utils.js"></script>
+<script src="tools.js"></script>
+<script src="videos.js"></script>
+<script src="bili.js"></script>
+<script src="script.js"></script>
+<script src="pager.js"></script>
+<script src="pages.js"></script>
+<script nonce="forceReveal">document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('force-in')});</script>
+</body>
+</html>
